@@ -1,1 +1,4 @@
-Fapbank is a plugin-based, database backed solution for your local fapping needs.
+Fapbank is a plugin-based, database backed solution for your local fapping needs.  Fapping content (from here on, fap resources) can come from a lot of sources, like Reddit, 4chan, Imgur, or plain URLs.  There are resources you want to "bookmark", meaning that you want to revisit at a later time, and there are resources you want to scrape. You might want to scrape at different levels, like whether or not to save Reddit comments.  Also, you might want to periodically re-scrape, as with a 4chan thread.
+
+FapBank itself deals in managing FapResource objects, which are objects that get stored in the database.  At its core, a FapResource object may be very simple: Say, a URL, a description, and some tags.  (In fact, these come along automatically.)  Significantly, a FapResource may create its own child resources (for example, files); most custom resources will define one or more of these for the scraping process.
+
