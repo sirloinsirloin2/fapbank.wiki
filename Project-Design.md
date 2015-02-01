@@ -1,0 +1,1 @@
+Fapbank is a plugin-based, database backed solution for your local fapping needs.
